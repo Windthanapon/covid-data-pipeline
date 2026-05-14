@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# Airflow
+logs/
+airflow.db
+airflow-webserver.pid
+.airflowignore
+
+# Docker
+*.log
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Data Layers
+data/bronze/
+data/silver/
+data/gold/
+
+# Optional Raw Data
+# data/raw/
+
+# Reports
+# reports/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary Files
+tmp/
+temp/
